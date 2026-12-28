@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Maine Coon Kitten Care Guide</title>
+<style>
+:root{--reading-size:22px;--ink:#171c22;--navy:#193b50;--muted:#394c55;--line:#b3c2c9;--paper:#fff;--soft:#edf4f6;--red:#922321;--red-soft:#fff2ef;--green:#17533f}
+*{box-sizing:border-box}
+html{font-size:var(--reading-size);scroll-behavior:smooth}
+body{margin:0;background:#f0f3f3;color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:1rem;line-height:1.6;overflow-wrap:break-word}
+a{color:#144b70;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:4px solid #dc9300;outline-offset:3px}
+h1,h2,h3{color:var(--navy);line-height:1.16;margin:0 0 .7rem;letter-spacing:-.015em}
+h1{font-size:2.05rem;max-width:19ch}
+h2{font-size:1.54rem;margin-top:0}
+h3{font-size:1.13rem;margin-top:1.2rem;margin-bottom:.45rem}
+p{margin:.5rem 0 .85rem}
+ul,ol{margin:.6rem 0 1rem;padding-left:1.35rem}
+li{padding-left:.12rem;margin:.38rem 0}
+strong{font-weight:750}
+.wrap{max-width:820px;margin:auto;background:var(--paper);min-height:100vh}
+header{padding:1.35rem 1rem 1.15rem;background:var(--navy);color:#fff}
+header h1{color:#fff}
+header p{font-size:1rem;line-height:1.45;max-width:34ch;margin:.6rem 0 0}
+.kicker{font-size:.77rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#c8e9ef;margin:0 0 .65rem}
+.toolbar{padding:.85rem 1rem;background:#e5eef0;border-bottom:2px solid #c6d5d9;display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+.toolbar span{font-size:.9rem;font-weight:bold;flex:1 1 100%}
+button{font:inherit;font-weight:bold;color:var(--navy);background:white;border:2px solid var(--navy);border-radius:.25rem;padding:.4rem .65rem;min-height:48px;cursor:pointer}
+button.primary{background:var(--navy);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+main{padding:0 1rem 1rem}
+section{padding:1.35rem 0;border-bottom:2px solid var(--line);scroll-margin-top:1rem}
+section:last-child{border-bottom:0}
+.lead{font-size:1.06rem;line-height:1.55}
+.quicknav{margin:.8rem 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:.35rem;list-style:none}
+.quicknav a{display:block;padding:.5rem .6rem;min-height:48px;border:1px solid var(--line);border-radius:.2rem;background:var(--soft);font-weight:bold;line-height:1.35}
+.quicknav li{margin:0;padding:0}
+.callout{padding:.9rem .9rem;margin:1rem 0;background:var(--soft);border-left:5px solid var(--navy)}
+.callout h3{margin-top:0}
+.emergency{background:var(--red-soft);border:3px solid var(--red);padding:.85rem .9rem;border-radius:.25rem}
+.emergency h2,.emergency h3{color:var(--red)}
+.emergency h3{margin-top:.8rem;font-size:1.16rem}
+.emergency ul{margin:.45rem 0}
+.emergency a{color:#751715}
+.label{font-weight:bold;color:var(--navy);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;margin:0 0 .35rem}
+.checklist{list-style:none;padding-left:0;margin:.65rem 0}
+.checklist li{position:relative;padding-left:1.45rem;margin:.55rem 0}
+.checklist li::before{content:"";position:absolute;left:0;top:.34em;width:.8em;height:.8em;border:2px solid var(--navy);border-radius:2px}
+.schedule{display:grid;gap:.55rem;margin:.8rem 0 1rem}
+.meal,.food,.source{border:1px solid var(--line);border-radius:.28rem;background:#fff;padding:.75rem .8rem;min-width:0}
+.meal strong{display:block;color:var(--navy);font-size:1.14rem;line-height:1.3}
+.meal p,.food p,.source p{margin:.2rem 0 0}
+.food{margin:.65rem 0}
+.food h3{margin:0 0 .3rem}
+.price{font-size:.95rem;font-weight:bold;color:var(--green)}
+.cite{font-size:.82em;font-weight:bold;white-space:nowrap}
+.note{font-size:.91rem;color:var(--muted)}
+.age-list{padding:0;list-style:none;margin:.65rem 0 1rem}
+.age-list li{border-bottom:1px solid var(--line);padding:.5rem 0;margin:0}
+.age-list strong{display:block;color:var(--navy)}
+.sources{display:grid;gap:.55rem}
+.source{scroll-margin-top:1rem}
+.source a{font-weight:700}
+.source .type{display:block;font-size:.76rem;line-height:1.4;font-weight:bold;color:var(--muted);margin:.15rem 0 .3rem}
+.contact{margin:1rem 0;padding:.75rem .8rem;border:2px solid var(--navy)}
+.contact p{margin:.2rem 0 .6rem}
+.field{display:block;border-bottom:1.5px solid #4b585d;min-height:1.45em;margin:.1rem 0 .6rem}
+.skip{position:absolute;left:.5rem;top:-100rem;background:#fff;padding:.5rem;z-index:5}
+.skip:focus{top:.5rem}
+footer{padding:.8rem 1rem 1.4rem;background:#e5eef0;font-size:.86rem;color:#31444d}
+@media(min-width:720px){header{padding:1.6rem 1.7rem}main{padding:0 1.7rem 1.6rem}.toolbar{padding:.85rem 1.7rem}.toolbar span{flex:0 0 auto;margin-right:.4rem}.quicknav{grid-template-columns:1fr 1fr}.schedule{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+ @page{size:A5 portrait;margin:.42in}
+ html{font-size:15pt!important;scroll-behavior:auto}
+ body{background:white;line-height:1.46;color:#111}
+ .wrap{max-width:none;margin:0;background:white}
+ header{background:white;color:#111;padding:0 0 .3rem;border-bottom:2px solid #193b50}
+ header h1{color:#193b50;font-size:2rem;max-width:none}
+ header p{max-width:none;font-size:1rem}
+ .kicker{color:#193b50;font-size:.72rem}
+ .toolbar,.quicknav,.skip,.screen-only{display:none!important}
+ main{padding:0}
+ section{padding:.85rem 0;border-bottom:1px solid #a2a2a2;break-inside:auto}
+ h1,h2,h3{break-after:avoid;page-break-after:avoid}
+ h2{font-size:1.4rem}
+ h3{font-size:1.1rem}
+ p,li{orphans:3;widows:3}
+ .meal,.food,.contact,.callout,.source{break-inside:avoid;page-break-inside:avoid}
+ .schedule{grid-template-columns:1fr;gap:.35rem}
+ .meal,.food,.source{padding:.5rem .6rem;border-radius:0}
+ .food{margin:.35rem 0}
+ .quick-start{break-inside:auto}
+ .sources{gap:.3rem}
+ .source{padding:.35rem .5rem}
+ .source p{font-size:.88rem}
+ .source .type{font-size:.72rem}
+ footer{background:white;padding:.5rem 0;border-top:1px solid #bbb}
+ a{color:#144b70;text-decoration:underline}
+ .emergency{background:white;border:2px solid #922321}
+ .callout{background:white;border:1px solid #a2a2a2;border-left:4px solid #193b50}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to care guide</a>
+<div class="wrap">
+<header>
+<p class="kicker">New owner handbook</p>
+<h1>Your Maine Coon Kitten</h1>
+<p>A practical guide to a healthy, happy life, starting at eight weeks old.</p>
+</header>
+<div class="toolbar" role="group" aria-label="Reading and printing controls">
+<span>Reading size</span>
+<button type="button" id="smaller" aria-label="Decrease text size">A−</button>
+<button type="button" id="larger" aria-label="Increase text size">A+</button>
+<button type="button" id="reset">Reset</button>
+<button type="button" class="primary" id="print">Print / save PDF</button>
+<span id="size-status" role="status" aria-live="polite" style="font-weight:normal;font-size:.75rem;flex:1 1 100%">Large text is on.</span>
+</div>
+<main id="main">
+<section class="quick-start" id="start">
+<h2>Start here</h2>
+<p class="lead">The three most important things are steady growth, a safe home, and regular veterinary care. This guide assumes a healthy, fully weaned kitten around eight weeks old.</p>
+<div class="callout"><p><strong>If she is still with her breeder:</strong> ask whether she can stay with her mother and littermates until about 12–14 weeks. The Maine Coon Cat Club recommends collection from 13 weeks. If she is already home, there is no need to panic; arrange a veterinary check and continue gentle socialization. <a class="cite" href="#s3">[3]</a></p></div>
+<nav aria-label="Care guide contents" class="screen-only">
+<ul class="quicknav">
+<li><a href="#emergency">When to call the vet</a></li>
+<li><a href="#daily">Daily care routine</a></li>
+<li><a href="#food">Food and feeding</a></li>
+<li><a href="#settling">Bringing her home</a></li>
+<li><a href="#home">A safe home and litter</a></li>
+<li><a href="#grooming">Grooming and play</a></li>
+<li><a href="#vet">Health and veterinary care</a></li>
+<li><a href="#lifetime">Care as she grows</a></li>
+<li><a href="#resources">Trusted resources</a></li>
+</ul>
+</nav>
+</section>
+<section id="emergency">
+<div class="emergency">
+<h2>Know when to get help</h2>
+<h3>Emergency: go to a veterinary ER now</h3>
+<ul>
+<li>Difficulty breathing, open-mouth breathing, or blue or very pale gums.</li>
+<li>Collapse, extreme weakness, seizure, sudden inability to walk, or serious injury.</li>
+<li>Repeated straining to urinate with little or no urine.</li>
+<li>Known or suspected poisoning, especially any contact with true lilies or daylilies.</li>
+</ul>
+<h3>Call your vet promptly, especially for a young kitten</h3>
+<ul>
+<li>Refusing food, struggling to drink, unusual tiredness, or noticeably reduced activity.</li>
+<li>Repeated vomiting, persistent diarrhea, blood in stool, or weight loss.</li>
+<li>Any sudden change that makes you concerned. Young kittens can deteriorate quickly.</li>
+</ul>
+<p><strong>Do not give human medications or induce vomiting.</strong> For suspected poison exposure, contact a veterinary ER or ASPCA Poison Control immediately.</p>
+<p><a href="tel:+18884264435">ASPCA Poison Control: 888-426-4435</a> (U.S., 24 hours; a fee may apply).</p>
+<p class="note"><a class="cite" href="#s18">[18]</a> <a class="cite" href="#s19">[19]</a> <a class="cite" href="#s20">[20]</a> <a class="cite" href="#s27">[27]</a></p>
+</div>
+<div class="contact">
+<h3 style="margin-top:0">Keep these details handy</h3>
+<p>Regular vet and telephone:</p><span class="field"></span>
+<p>24-hour emergency vet and telephone:</p><span class="field"></span>
+<p>Kitten's name, birth date and microchip:</p><span class="field"></span>
+</div>
+</section>
+<section id="daily">
+<h2>Daily care at 8–12 weeks</h2>
+<p><strong>Four small meals daily</strong> are a sensible starting routine. The times below are an example, not a strict medical prescription. <a class="cite" href="#s1">[1]</a> <a class="cite" href="#s3">[3]</a> <a class="cite" href="#s4">[4]</a> <a class="cite" href="#s5">[5]</a></p>
+<div class="schedule" aria-label="Example daily feeding schedule">
+<div class="meal"><strong>6:00 AM</strong><p>Wet kitten food and fresh water.</p></div>
+<div class="meal"><strong>11:30 AM</strong><p>Measured dry kitten food from a timed feeder, if needed.</p></div>
+<div class="meal"><strong>6:00 PM</strong><p>Wet kitten food, litter check and play.</p></div>
+<div class="meal"><strong>10:00 PM</strong><p>Final small meal, gentle play and water check.</p></div>
+</div>
+<p>As a starting point, divide the total daily calories into roughly four portions. Wet and dry foods have different calories per gram, so do not divide them by volume alone.</p>
+<h3>Every day</h3>
+<ul class="checklist">
+<li>Provide four meals and clean, fresh water.</li>
+<li>Scoop the litter boxes and notice urine and stool.</li>
+<li>Watch appetite, energy, walking and breathing.</li>
+<li>Provide short, supervised play sessions and quiet rest.</li>
+<li>Gently touch paws, ears and coat if she is comfortable.</li>
+<li>Make sure doors, windows and dangerous items are secure.</li>
+</ul>
+<p class="note">When you are away, a measured automatic dry-food feeder can provide the midday meal. Use a refrigerated or properly chilled wet feeder if you want to offer wet food while away. Discard wet food that has been sitting at room temperature for more than about 1–2 hours, sooner in heat. <a class="cite" href="#s29">[29]</a></p>
+</section>
+<section id="food">
+<h2>Food and healthy growth</h2>
+<p>Choose a food whose nutritional adequacy label confirms it is complete and balanced for feline <strong>growth</strong> or <strong>all life stages</strong>. Avoid adult-maintenance-only foods as the main diet during kittenhood. Offer wet and dry kitten food if she likes both. <a class="cite" href="#s2">[2]</a> <a class="cite" href="#s8">[8]</a></p>
+<div class="callout">
+<h3>Do not chase a larger adult size</h3>
+<p>Maine Coons can take several years to reach full physical maturity; this is not a reason to extend kitten food indefinitely. Their adult size is strongly influenced by genetics. Feed enough for healthy development and check body condition; do not attempt to make a kitten grow faster with extra calories, calcium or supplements. Recent research notes a lack of breed-specific energy requirement equations for Maine Coons. <a class="cite" href="#s2">[2]</a> <a class="cite" href="#s5">[5]</a></p>
+</div>
+<h3>Five practical food options</h3>
+<p class="note">Price examples from the earlier U.S. Chewy comparison, December 28, 2026; prices can change. These are practical choices, not a scientifically proven ranking of brands. The first three are wet foods, and the last two are dry foods.</p>
+<div class="food"><h3>1. Royal Canin Mother &amp; Babycat Mousse</h3><span class="price">$54.96 / 24 × 3 oz cans ($2.29 each)</span><p>Best fit for early weaning: a soft mousse designed for kittens aged 1–4 months. <a href="https://www.chewy.com/royal-canin-feline-health-nutrition/dp/33913">Price example</a> · <a class="cite" href="#s10">[10]</a></p></div>
+<div class="food"><h3>2. Hill's Science Diet Kitten Liver &amp; Chicken Entrée</h3><span class="price">$42.24 / 24 × 2.9 oz cans ($1.76 each)</span><p>A complete kitten wet food and a more affordable option. <a href="https://www.chewy.com/hills-science-diet-kitten-liver/dp/137665">Price example</a></p></div>
+<div class="food"><h3>3. Purina Pro Plan Kitten Chicken &amp; Liver</h3><span class="price">$47.04 / 24 × 3 oz cans ($1.96 each)</span><p>Complete growth nutrition with animal protein, taurine and moisture. <a href="https://www.chewy.com/purina-pro-plan-kitten-classic/dp/52856">Price example</a></p></div>
+<div class="food"><h3>4. Hill's Science Diet Kitten Chicken Dry</h3><span class="price">$34.97 / 7 lb bag ($5.00/lb)</span><p>Growth formula with balanced minerals, DHA and a prebiotic fiber blend. <a href="https://www.chewy.com/hills-science-diet-kitten-healthy/dp/37893">Price example</a> · <a class="cite" href="#s9">[9]</a></p></div>
+<div class="food"><h3>5. Purina Pro Plan Kitten Chicken &amp; Rice Dry</h3><span class="price">$27.08 / 7 lb bag ($3.87/lb)</span><p>Good value for a complete growth formula containing DHA. <a href="https://www.chewy.com/purina-pro-plan-complete-essentials/dp/1972694">Price example</a></p></div>
+<div class="callout"><h3>What about Costco Kirkland pâté?</h3><p>The 45-pack contains 3.5 oz trays and was estimated at about $33, or 73¢ per tray. Costco lists this particular product for <strong>adult cats</strong>. It is not a substitute for a kitten growth diet. Reconsider after maturity. <a class="cite" href="#s11">[11]</a></p></div>
+<h3>How much to feed</h3>
+<ul>
+<li>Start with the food package's feeding chart for her current age and actual weight.</li>
+<li>If combining foods, count the calories from both. Ask the veterinarian to confirm a daily target.</li>
+<li>Weigh her weekly on a reliable scale, record the result, and monitor steady growth. Contact the vet for loss of weight or failure to gain as expected.</li>
+<li>Leave water available at all times. Do not give cow's milk. Avoid raw diets because of pathogen risk; use homemade diets only with a plan formulated by a veterinary nutrition specialist.</li>
+<li>Keep her on the breeder's existing food during the initial adjustment and change gradually over about 7–10 days if needed.</li>
+</ul>
+<p class="note">A 2025 kitten study supports certain prebiotic fiber blends for stool and digestive health, but it does not prove that any retail product is superior. <a class="cite" href="#s2">[2]</a> <a class="cite" href="#s8">[8]</a> <a class="cite" href="#s9">[9]</a> <a class="cite" href="#s24">[24]</a></p>
+<h3>How often to feed as she grows</h3>
+<ul class="age-list">
+<li><strong>8–12 weeks</strong> Four meals a day.</li>
+<li><strong>3–6 months</strong> Three to four meals daily.</li>
+<li><strong>6–12 months</strong> Two to three meals daily; continue kitten food.</li>
+<li><strong>12–15 months</strong> Discuss the transition to adult food with the vet based on individual growth and body condition. Royal Canin's Maine Coon growth formula is intended through 15 months; that is a product-specific recommendation, not a proven universal deadline. <a class="cite" href="#s28">[28]</a></li>
+<li><strong>Adult years</strong> Continue measured meals and adjust as activity, weight and health change.</li>
+</ul>
+<p class="note">Frequency guidance: <a class="cite" href="#s1">[1]</a> <a class="cite" href="#s4">[4]</a> <a class="cite" href="#s5">[5]</a>.</p>
+</section>
+<section id="settling">
+<h2>Her first few days at home</h2>
+<ul class="checklist">
+<li>Set up one quiet, kitten-proof room with bedding, water, food, litter boxes, a scratching surface and a safe hiding place.</li>
+<li>Obtain the breeder's food schedule, food brand, litter type, vaccination and deworming records, registration documents (if applicable), and health screening records.</li>
+<li>Let her approach you. Sit calmly nearby and avoid forcing cuddles or introductions.</li>
+<li>Give her time to explore additional rooms gradually. Keep interactions with other pets supervised and separate their food, litter and resting spaces.</li>
+<li>Book a new-kitten veterinary visit promptly after bringing her home. Take all records and ask whether a stool sample is needed.</li>
+</ul>
+<p>Positive, patient introductions are especially important at this age. The primary socialization period begins very early, and learning continues beyond it. <a class="cite" href="#s1">[1]</a> <a class="cite" href="#s3">[3]</a> <a class="cite" href="#s23">[23]</a></p>
+</section>
+<section id="home">
+<h2>A safe home for a large cat</h2>
+<h3>Essential supplies</h3>
+<ul class="checklist">
+<li>Complete kitten food, water bowls and a food scale or measuring cup.</li>
+<li>Two litter trays for one cat, in separate quiet places. Start with a low entrance and the litter she knows; use unscented litter.</li>
+<li>Large, sturdy scratching posts with horizontal and vertical options.</li>
+<li>Stable cat trees, low beginner platforms and gradual climbing opportunities.</li>
+<li>A strong carrier sized for an adult Maine Coon, secure resting areas and washable bedding.</li>
+<li>Metal grooming comb, cat nail trimmer and cat-safe toothbrush and toothpaste.</li>
+<li>Safe toys and a secure place to store strings and wand toys when not supervised.</li>
+</ul>
+<h3>Prevent common accidents</h3>
+<ul>
+<li>Remove true lilies and daylilies, including petals, pollen and vase water, from the home.</li>
+<li>Keep human medicine, chemicals, essential oils, rodent poison and dog flea treatments out of reach. Only use cat-safe veterinary products.</li>
+<li>Secure cords, blind strings, sewing thread, hair ties and small objects. Check washers, dryers, recliners and doors before use.</li>
+<li>Keep windows screened, balconies secure, and the kitten indoors or only outdoors under safe supervision. Do not use human medications.</li>
+</ul>
+<h3>Litter care</h3>
+<p>Scoop at least daily. Keep the boxes easy to reach and away from food and water; replace undersized trays as she gets bigger. A general guide is a tray at least 1.5 times her length from nose to tail base. <a class="cite" href="#s1">[1]</a> <a class="cite" href="#s20">[20]</a></p>
+</section>
+<section id="grooming">
+<h2>Grooming, play and training</h2>
+<h3>Coat and claws</h3>
+<ul>
+<li>Start with short, gentle combing sessions now. Aim for 2–3 sessions a week, with more frequent combing when coat texture or tangles require it.</li>
+<li>Use a wide-tooth metal comb and check the armpits, behind the ears and belly. Never pull hard or cut mats close to the skin with scissors; seek a groomer or vet for stubborn mats.</li>
+<li>Check claws weekly and trim only the clear tip if you have been shown how. Stop if she is anxious.</li>
+<li>Gradually introduce tooth brushing with cat-safe toothpaste. Ask the vet for a demonstration.</li>
+</ul>
+<h3>Social and mental development</h3>
+<ul>
+<li>Play in several short sessions each day. Use a wand toy, safe balls or puzzle feeders; never encourage hands or feet as prey.</li>
+<li>Teach her to enjoy the carrier, gentle handling and everyday household sounds with rewards. Allow her to retreat whenever she wants.</li>
+<li>Offer places to climb, hide, rest and observe. Rotate toys and reward calm behavior; avoid frightening punishment.</li>
+<li>Encourage independence while providing daily companionship. Maine Coons often enjoy interaction, but every cat has a different personality.</li>
+</ul>
+<p class="note">Breed and behavior guidance: <a class="cite" href="#s1">[1]</a> <a class="cite" href="#s4">[4]</a> <a class="cite" href="#s6">[6]</a> <a class="cite" href="#s7">[7]</a> <a class="cite" href="#s23">[23]</a>.</p>
+</section>
+<section id="vet">
+<h2>Veterinary care and breed health</h2>
+<p>Bring the breeder's records to the first appointment. Your veterinarian should set an individual schedule; the following is typical U.S. guidance, not a vaccination order.</p>
+<ul class="checklist">
+<li>Arrange the initial wellness exam, weight and body-condition assessment and parasite prevention plan.</li>
+<li>Review the FVRCP kitten vaccine series (usually starts around 6–8 weeks and repeats every 3–4 weeks until at least 16 weeks, sometimes later based on risk).</li>
+<li>Ask about feline leukemia (FeLV) vaccination and testing, rabies vaccination according to local law and product instructions, and boosters.</li>
+<li>Discuss fecal parasite testing, deworming and ongoing age-appropriate flea prevention. Use only vet-approved cat products.</li>
+<li>Discuss microchipping and spay/neuter timing. The AVMA supports sterilization of cats by five months; individual timing is decided with the veterinarian.</li>
+</ul>
+<p class="note">Veterinary references: <a class="cite" href="#s12">[12]</a> <a class="cite" href="#s13">[13]</a> <a class="cite" href="#s14">[14]</a>.</p>
+<h3>Specific Maine Coon health questions</h3>
+<ul>
+<li><strong>HCM (hypertrophic cardiomyopathy):</strong> ask for parental heart ultrasound (echocardiography) screening and HCM DNA results. A negative test for the known mutation does not rule out all HCM. Discuss future screening with your vet.</li>
+<li><strong>Hip dysplasia:</strong> ask for parental hip screening records. Report lameness, reluctance to jump or abnormal movement.</li>
+<li><strong>SMA (spinal muscular atrophy):</strong> ask for DNA testing records.</li>
+<li><strong>PK deficiency:</strong> ask about inherited pyruvate kinase deficiency screening.</li>
+</ul>
+<p>These risks do not mean your kitten will develop disease. Screening and regular vet visits help detect concerns. <a class="cite" href="#s6">[6]</a> <a class="cite" href="#s15">[15]</a> <a class="cite" href="#s16">[16]</a> <a class="cite" href="#s17">[17]</a> <a class="cite" href="#s21">[21]</a></p>
+</section>
+<section id="lifetime">
+<h2>Care throughout her life</h2>
+<ul class="age-list">
+<li><strong>Kittenhood</strong> Focus on complete growth nutrition, gentle grooming habits, vaccinations, parasite control, and safe exploration. Weigh regularly and keep records.</li>
+<li><strong>Young adult</strong> Move to adult food when appropriate, maintain a healthy body condition, check teeth and claws, and keep up play and preventive care.</li>
+<li><strong>Mature adult</strong> Arrange routine wellness visits at least yearly; ask about heart health, mobility and dental care and follow your vet's recommendations.</li>
+<li><strong>Senior years</strong> Discuss more frequent wellness visits, comfortable resting places, easy-entry litter trays, lower climbing steps and screening for age-related disease.</li>
+</ul>
+<p>Watch for changes in eating, drinking, urination, stool, mobility, weight and personality. Cats may hide discomfort; notice changes even when they seem small.</p>
+<h3>Keep a simple health record</h3>
+<p>Record date, weight, food amounts, vaccinations, medicine, and any unusual symptoms. Take the record to every visit.</p>
+<p>Next veterinary appointment: <span class="field"></span></p>
+</section>
+<section id="resources">
+<h2>Trusted resources</h2>
+<p>Start with the kitten care booklet, Maine Coon Cat Club and Maine Coon Central. Use veterinary advice for medical decisions; breeder and owner blogs are useful for practical experience but are not substitute clinical evidence.</p>
+<h3>Veterinary guidance and research</h3>
+<div class="sources">
+<div class="source" id="s1"><span class="type">[1] Veterinary and feline welfare guidance · 2024</span><a href="https://icatcare.org/resources/icatcare-kitten-booklet-2024.pdf">International Cat Care: Caring for your new kitten</a><p>Feeding frequency, litter, socialization, safety and behavior. Excellent first read.</p></div>
+<div class="source" id="s2"><span class="type">[2] Peer-reviewed · 2024</span><a href="https://doi.org/10.1177/1098612X241228042">Journal of Feline Medicine and Surgery: Identifying the target population and preventive strategies to combat feline obesity</a><p>Growth nutrition, body condition and limitations of breed-specific calorie research.</p></div>
+<div class="source" id="s5"><span class="type">[5] Veterinary hospital breed guide</span><a href="https://vcahospitals.com/animal-specialty-group/for-patients/know-your-pet/cat-breeds/maine-coon">VCA: Maine Coon</a><p>Breed-specific care, grooming and feeding three to four times daily.</p></div>
+<div class="source" id="s8"><span class="type">[8] Peer-reviewed · 2022</span><a href="https://doi.org/10.1177/1098612X221090389">Journal of Feline Medicine and Surgery: Commercial vs Homemade Cat Diets</a><p>Why complete nutritional adequacy and life-stage formulation matter.</p></div>
+<div class="source" id="s9"><span class="type">[9] Peer-reviewed · 2025</span><a href="https://doi.org/10.1093/jas/skaf408">Journal of Animal Science: Food supplemented with a novel fiber blend in kittens</a><p>Research on a particular prebiotic fiber blend and gastrointestinal health; does not rank retail brands.</p></div>
+<div class="source" id="s25"><span class="type">[25] Peer-reviewed · 2024</span><a href="https://doi.org/10.3389/fvets.2024.1355390">Frontiers in Veterinary Science: Evaluation of anti-Fel d 1 IgY ingredient for pet food on growth performance in kittens</a><p>Controlled growth and tolerability study involving eight-week-old domestic kittens.</p></div>
+<div class="source" id="s26"><span class="type">[26] Peer-reviewed · 2026</span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13023309/">Nutritional Evaluation of Commercial Dog and Cat Foods Based on Key Nutrient Requirements</a><p>Commercial pet food nutrient analysis; not a head-to-head Maine Coon trial.</p></div>
+<div class="source" id="s12"><span class="type">[12] Veterinary vaccination guidelines</span><a href="https://www.aaha.org/resources/2020-aahaaafp-feline-vaccination-guidelines/core-vaccines-for-pet-cats/">AAHA/AAFP: Core Vaccines for Pet Cats</a><p>Discuss the vaccine series, individual risk and timing with your veterinarian.</p></div>
+<div class="source" id="s13"><span class="type">[13] Veterinary parasite guidance</span><a href="https://capcvet.org/guidelines/ascarid/">Companion Animal Parasite Council: Ascarids</a><p>Kitten parasite testing and prevention.</p></div>
+<div class="source" id="s14"><span class="type">[14] Veterinary association guidance</span><a href="https://avma.org/resources-tools/pet-owners/petcare/spaying-and-neutering">American Veterinary Medical Association: Spaying and neutering</a></div>
+<div class="source" id="s15"><span class="type">[15] University veterinary genetics laboratory</span><a href="https://vgl.vetmed.ucdavis.edu/test/maine-coon-hcm">UC Davis: Maine Coon HCM genetic testing</a></div>
+<div class="source" id="s16"><span class="type">[16] University veterinary genetics laboratory</span><a href="https://vgl.vetmed.ucdavis.edu/test/maine-coon-sma">UC Davis: Maine Coon spinal muscular atrophy</a></div>
+<div class="source" id="s17"><span class="type">[17] University veterinary genetics laboratory</span><a href="https://vgl.vetmed.ucdavis.edu/test/pk-deficiency-cat">UC Davis: Feline pyruvate kinase deficiency</a></div>
+<div class="source" id="s18"><span class="type">[18] Veterinary emergency guidance</span><a href="https://www.vet.cornell.edu/hospitals/services/urgent-care">Cornell University: Urgent care and emergency signs</a></div>
+<div class="source" id="s19"><span class="type">[19] Animal poison support</span><a href="https://www.aspca.org/pet-care/aspca-poison-control">ASPCA Poison Control</a> (<a href="tel:+18884264435">888-426-4435</a>)</div>
+<div class="source" id="s20"><span class="type">[20] Veterinary household safety</span><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/common-cat-hazards">Cornell Feline Health Center: Common cat hazards</a></div>
+<div class="source" id="s27"><span class="type">[27] Veterinary health guidance</span><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease">Cornell: Feline lower urinary tract disease</a> · <a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/anorexia">Loss of appetite</a></div>
+<div class="source" id="s29"><span class="type">[29] Veterinary practical feeding guidance</span><a href="https://vcahospitals.com/pediatric/kitten/nutrition/wet-or-dry-cat-food">VCA: Kitten wet or dry cat food</a></div>
+</div>
+<h3>Maine Coon people and communities</h3>
+<div class="sources">
+<div class="source" id="s3"><span class="type">[3] Breed club</span><a href="https://maine-coon-cat-club.com/looking-for-a-cat/advice/">Maine Coon Cat Club: Advice for buyers and new owners</a><p>Kitten collection, food routines and settling in.</p></div>
+<div class="source" id="s4"><span class="type">[4] Experienced owner blog</span><a href="https://www.mainecooncentral.com/maine-coon-kitten-care/">Katrina Stewardson: Maine Coon Central</a><p>Practical everyday care, growth, training, feeding and gear; owner experience rather than clinical advice.</p></div>
+<div class="source" id="s6"><span class="type">[6] Breed registry</span><a href="https://tica.org/breed/maine-coon/">The International Cat Association (TICA): Maine Coon</a><p>Breed characteristics, grooming, health and the breed committee.</p></div>
+<div class="source" id="s7"><span class="type">[7] Breed registry</span><a href="https://cfa.org/breed/maine-coon-cat/">Cat Fanciers' Association: Maine Coon Cat</a><p>Breed profile and grooming guidance.</p></div>
+<div class="source" id="s21"><span class="type">[21] Established breeder and breed committee chair</span><a href="https://www.chemicoons.com/about">Liz Hansen-Brown: Chemicoons</a> · <a href="https://www.chemicoons.com/links">Health resources</a><p>TICA Maine Coon Breed Committee chair in the 2026 listing; useful for breed knowledge and screening questions.</p></div>
+<div class="source" id="s22"><span class="type">[22] Owner community</span><a href="https://www.maine-coon-cat-nation.com/">Carrie Profenno: Maine Coon Cat Nation</a><p>Long-running community and everyday Maine Coon ownership experience.</p></div>
+<div class="source" id="s23"><span class="type">[23] Kitten rescue educator</span><a href="https://www.kittenlady.org/78w">Hannah Shaw: The Kitten Lady, 7–8 weeks</a><p>Development, socialization, nutrition and age-specific tips; not breed-specific.</p></div>
+<div class="source" id="s24"><span class="type">[24] Breeder care guide</span><a href="https://www.townhillmainecoons.com/kitten-care-guide">Townhill Maine Coons: Kitten Care Guide</a><p>Transition, routines, feeding and grooming. Use clinical sources for medical decisions.</p></div>
+</div>
+<h3>Food label and manufacturer information</h3>
+<div class="sources">
+<div class="source" id="s10"><span class="type">[10] Manufacturer product information</span><a href="https://www.royalcanin.com/us/cats/products/retail-products/mother-%26-babycat-ultra-soft-mousse-in-sauce-4098/1">Royal Canin Mother &amp; Babycat Ultra Soft Mousse</a></div>
+<div class="source" id="s11"><span class="type">[11] Retail product life-stage label</span><a href="https://www.costco.com/p/-/kirkland-signature-pate-cat-food-variety-pack-35-oz-45-count/100986874">Costco Kirkland Signature Pâté 45-pack (adult)</a></div>
+<div class="source" id="s28"><span class="type">[28] Manufacturer veterinary product guide</span><a href="https://catvets.com/wp-content/uploads/2025/09/Royal-Canin-Veterinary-Health-Nutrition-Product-Guide-April-2025-sml.pdf#page=296">Royal Canin Veterinary Health Nutrition Product Guide: Maine Coon Kitten</a></div>
+</div>
+</section>
+</main>
+<footer>
+<p><strong>About this guide:</strong> Prepared December 28, 2026 for a new Maine Coon owner. It summarizes veterinary guidance, research, breed association advice and experienced owner resources. It is educational and does not replace an individual veterinary assessment.</p>
+<p class="screen-only">To keep a copy for your phone, use <strong>Print / save PDF</strong> at the top. Choose Save as PDF in your browser's print options. The print layout uses large text, a narrow A5 portrait page for phone reading, and excludes the reading controls. Your browser may let you choose a different paper size.</p>
+</footer>
+</div>
+<script>
+(function(){
+  const root=document.documentElement;
+  let size=22;
+  const smaller=document.getElementById('smaller');
+  const larger=document.getElementById('larger');
+  const status=document.getElementById('size-status');
+  function setSize(n){
+    size=Math.max(20,Math.min(32,n));
+    root.style.setProperty('--reading-size',size+'px');
+    smaller.disabled=size===20;
+    larger.disabled=size===32;
+    status.textContent='Text size: '+size+' pixels.';
+  }
+  smaller.addEventListener('click',()=>setSize(size-2));
+  larger.addEventListener('click',()=>setSize(size+2));
+  document.getElementById('reset').addEventListener('click',()=>setSize(22));
+  document.getElementById('print').addEventListener('click',()=>window.print());
+})();
+</script>
+</body>
+</html>
